@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:39ff14&height=170&section=header&text=Rabbid%20Raccoon&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=one%20GPU%20%C2%B7%20zero%20dollars%20%C2%B7%20zero%20excuses&descAlignY=72&descSize=18" width="100%"/>
 
-<a href="https://2db2du-byte.github.io"><img src="assets/rabbid-city.jpg" alt="Rabbid: a raccoon in aviator sunglasses and a leather jacket on a neon-lit city street at night" width="100%"/></a>
+<a href="https://rabbidraccoon.com"><img src="assets/rabbid-city.jpg" alt="Rabbid: a raccoon in aviator sunglasses and a leather jacket on a neon-lit city street at night" width="100%"/></a>
 
 <a href="https://github.com/2db2du-byte"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=680&lines=I+run+a+crew+of+AIs+on+my+own+GPU+%F0%9F%A6%9D;An+old+HP+runs+my+whole+house;Rick+lives+in+your+browser+now+%F0%9F%A7%AA;One+GPU.+Zero+dollars.+Zero+excuses.;If+it+ain't+free%2C+skip+it+%F0%9F%92%B8" alt="typing intro"/></a>
 
 ### 🔗 Find me everywhere
 
-<a href="https://2db2du-byte.github.io"><img src="https://img.shields.io/badge/🌐_Homepage-2db2du--byte.github.io-39ff14?style=for-the-badge&labelColor=1a1b26" alt="Homepage"/></a>
+<a href="https://rabbidraccoon.com"><img src="https://img.shields.io/badge/🌐_Homepage-rabbidraccoon.com-39ff14?style=for-the-badge&labelColor=1a1b26" alt="Homepage"/></a>
 <a href="https://huggingface.co/RabbidRaccoon"><img src="https://img.shields.io/badge/🤗_Hugging_Face-RabbidRaccoon-FFD21E?style=for-the-badge&labelColor=1a1b26" alt="Hugging Face"/></a>
 <a href="https://ollama.com/2db2du"><img src="https://img.shields.io/badge/🦙_Ollama-2db2du-ffffff?style=for-the-badge&labelColor=1a1b26" alt="Ollama"/></a>
 <a href="https://bsky.app/profile/rabbid-raccoon.bsky.social"><img src="https://img.shields.io/badge/🦋_Bluesky-rabbid--raccoon-1185FE?style=for-the-badge&labelColor=1a1b26" alt="Bluesky"/></a>
@@ -24,7 +24,7 @@
 
 I'm **Rabbid**. Not long ago I didn't know what `sudo` did. Now my own rig runs a crew of AI characters on **one RTX 5060 and zero subscriptions**, and an old HP runs the house. (It all started on a laptop with no GPU at all.)
 
-- 💗 **Pink Pulse runs the show.** My AI sidekick talks out loud, keeps a diary, searches the web and digs through my offline library. [Meet Pink](https://2db2du-byte.github.io/#pink).
+- 💗 **Pink Pulse runs the show.** My AI sidekick talks out loud, keeps a diary, searches the web and digs through my offline library. [Meet Pink](https://rabbidraccoon.com/#pink).
 - 🦝 **Pink has a crew.** 16 Misfits live in my PC, all characters I came up with.
 - 🧠 **Free brains, both ways.** Free cloud AIs when I'm online, my own GPU when the internet dies.
 - 🗄️ **An old HP runs the house.** 3 GB of RAM, no screen, no keyboard: ad blocking, backups and the family folder.
@@ -53,7 +53,7 @@ I'm **Rabbid**. Not long ago I didn't know what `sudo` did. Now my own rig runs 
 
 <!-- LATEST -->
 - **Dec 30, 2026** 🗄️ [I turned an old HP with 3 GB of RAM into the server that runs my house.](https://dev.to/rabbidraccoon/i-turned-an-old-hp-with-3-gb-of-ram-into-the-server-that-runs-my-house-4bi)
-- **Dec 30, 2026** 💗 [Meet Pink Pulse, the AI who replaced my swearing butler.](https://2db2du-byte.github.io/#pink)
+- **Dec 30, 2026** 💗 [Meet Pink Pulse, the AI who replaced my swearing butler.](https://rabbidraccoon.com/#pink)
 - **Nov 25, 2026** 🌍 [Live Translator: English subtitles for whatever my speakers play, and it translates my replies back.](https://github.com/2db2du-byte/live-translator)
 - **Nov 20, 2026** 🎩 [Hey Joshua v2: my voice butler got hands.](https://github.com/2db2du-byte/hey-joshua)
 - **Nov 3, 2026** 🤖 [Wanderer now pulls strange Wikipedia articles every 4 hours and posts field notes on a public page.](https://github.com/2db2du-byte/wanderer)
