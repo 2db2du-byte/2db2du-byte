@@ -4,7 +4,7 @@
 
 <a href="https://2db2du-byte.github.io"><img src="assets/rabbid-city.jpg" alt="Rabbid: a raccoon in aviator sunglasses and a leather jacket on a neon-lit city street at night" width="100%"/></a>
 
-<a href="https://github.com/2db2du-byte"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=680&lines=I+run+a+crew+of+AIs+on+my+own+GPU+%F0%9F%A6%9D;My+butler+has+the+mouth+of+George+Carlin+%F0%9F%8E%A9;Rick+lives+in+your+browser+now+%F0%9F%A7%AA;One+GPU.+Zero+dollars.+Zero+excuses.;If+it+ain't+free%2C+skip+it+%F0%9F%92%B8" alt="typing intro"/></a>
+<a href="https://github.com/2db2du-byte"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=680&lines=I+run+a+crew+of+AIs+on+my+own+GPU+%F0%9F%A6%9D;An+old+HP+runs+my+whole+house;Rick+lives+in+your+browser+now+%F0%9F%A7%AA;One+GPU.+Zero+dollars.+Zero+excuses.;If+it+ain't+free%2C+skip+it+%F0%9F%92%B8" alt="typing intro"/></a>
 
 ### 🔗 Find me everywhere
 
@@ -22,13 +22,14 @@
 
 ## 🦝 Who's this raccoon?
 
-I'm **Rabbid**. A few weeks ago I didn't know what `sudo` did. Now my own rig runs a whole crew of AI agents, a voice butler and its own private corner of the internet, on **one RTX 5060 and zero subscriptions**. (It all started on a laptop with no GPU at all.)
+I'm **Rabbid**. Not long ago I didn't know what `sudo` did. Now my own rig runs a crew of AI characters on **one RTX 5060 and zero subscriptions**, and an old HP runs the house. (It all started on a laptop with no GPU at all.)
 
-- 🧪 **I run an AI crew.** Rick, Morty, Birdperson, Beth and the gang babysit my backups, home lab and gadgets, then report in, in character, every single day.
-- 🎩 **My butler swears.** Joshua sleeps until he hears his name, then answers out loud with the manners of Jeeves and the mouth of George Carlin.
-- 🧠 **Free brains, both ways.** Local AIs on my RTX 5060, free cloud AIs as backup. The internet goes down, the crew keeps working.
-- 🐧 **Linux, all in.** Cut my teeth on Omarchy (Arch + Hyprland), now on Ubuntu 26.04, learning it one command at a time and breaking things on purpose in my lab.
-- 🔒 **Private by default.** If it can run on my own machine, it does.
+- 💗 **Pink Pulse runs the show.** My AI sidekick talks out loud, keeps a diary, searches the web and digs through my offline library. [Meet Pink](https://2db2du-byte.github.io/#pink).
+- 🦝 **Pink has a crew.** 16 Misfits live in my PC, all characters I came up with.
+- 🧠 **Free brains, both ways.** Free cloud AIs when I'm online, my own GPU when the internet dies.
+- 🗄️ **An old HP runs the house.** 3 GB of RAM, no screen, no keyboard: ad blocking, backups and the family folder.
+- 🐧 **Linux, all in.** Cut my teeth on Omarchy (Arch + Hyprland), now Ubuntu 26.04 on the rig and Debian 13 on the server.
+- 🔒 **Local first.** If it can run on my own machine, that's where I want it.
 
 > **House rule:** if it ain't totally free, skip it.
 
@@ -36,7 +37,7 @@ I'm **Rabbid**. A few weeks ago I didn't know what `sudo` did. Now my own rig ru
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=linux,ubuntu,arch,mint,bash,git,github,docker,py,neovim,obsidian,cloudflare,discord,apple,bots,md&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,mint,bash,git,github,docker,py,neovim,obsidian,cloudflare,discord,apple,bots,md&theme=dark)](https://skillicons.dev)
 
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-1a1b26?style=for-the-badge&logo=ubuntu&logoColor=E95420)](https://ubuntu.com)
 [![NVIDIA](https://img.shields.io/badge/RTX_5060-1a1b26?style=for-the-badge&logo=nvidia&logoColor=76B900)](https://www.nvidia.com)
@@ -51,6 +52,10 @@ I'm **Rabbid**. A few weeks ago I didn't know what `sudo` did. Now my own rig ru
 ## 📣 Latest
 
 <!-- LATEST -->
+- **Dec 30, 2026** 🗄️ [I turned an old HP with 3 GB of RAM into the server that runs my house.](https://dev.to/rabbidraccoon/i-turned-an-old-hp-with-3-gb-of-ram-into-the-server-that-runs-my-house-4bi)
+- **Dec 30, 2026** 💗 [Meet Pink Pulse, the AI who replaced my swearing butler.](https://2db2du-byte.github.io/#pink)
+- **Nov 25, 2026** 🌍 [Live Translator: English subtitles for whatever my speakers play, and it translates my replies back.](https://github.com/2db2du-byte/live-translator)
+- **Nov 20, 2026** 🎩 [Hey Joshua v2: my voice butler got hands.](https://github.com/2db2du-byte/hey-joshua)
 - **Nov 3, 2026** 🤖 [Wanderer now pulls strange Wikipedia articles every 4 hours and posts field notes on a public page.](https://github.com/2db2du-byte/wanderer)
 - **Oct 26, 2026** 📱 [DON'T PANIC upgrade: PC status, 4 PC buttons, talk-only Claude helpers, security pass](https://github.com/2db2du-byte/hitchhikers-guide)
 - **Oct 26, 2026** 🎶 [rgb-mood: my PC lights pulse with the bass, and glow by temperature when it's quiet](https://github.com/2db2du-byte/rgb-mood)
@@ -63,9 +68,10 @@ I'm **Rabbid**. A few weeks ago I didn't know what `sudo` did. Now my own rig ru
 |:-:|---|---|
 | 🧪 | [**Ask Rick**](https://huggingface.co/spaces/RabbidRaccoon/ask-rick) | **Try it now:** chat with a PG Rick Sanchez whose AI brain runs right inside *your* browser. No server. No account. |
 | 🦙 | [**Rick & Joshua on Ollama**](https://ollama.com/2db2du) | Put them on your own machine: `ollama run 2db2du/rick` or `ollama run 2db2du/joshua` |
-| 🛸 | [**crew-dashboard**](https://github.com/2db2du-byte/crew-dashboard) | **Mission Control**: the Rick and Morty dashboard + API that runs my AI crew |
+| 🌍 | [**live-translator**](https://github.com/2db2du-byte/live-translator) | English subtitles for anything your speakers play, about 100 languages, offline |
+| 🛸 | [**crew-dashboard**](https://github.com/2db2du-byte/crew-dashboard) | **Mission Control**: the Rick and Morty dashboard + API from my first AI crew |
 | 🧪 | [**crew**](https://github.com/2db2du-byte/crew) | The crew's daily jobs (n8n) and a "brain switch" that juggles 7 free AI services and falls back to local models |
-| 🎩 | [**hey-joshua**](https://github.com/2db2du-byte/hey-joshua) | The offline, always-listening voice butler |
+| 🎩 | [**hey-joshua**](https://github.com/2db2du-byte/hey-joshua) | My old swearing voice butler. Retired, still free to take |
 | 🧠 | [**ai-router**](https://github.com/2db2du-byte/ai-router) | `joshua`: terminal chat that routes every message to the best local model |
 | 🟩 | [**matrix-lab**](https://github.com/2db2du-byte/matrix-lab) | A Matrix-green desktop for Linux: a raccoon cursor + a seamless falling-code live wallpaper |
 | 🏠 | [**homelab**](https://github.com/2db2du-byte/homelab) | One command to run my self-hosted apps: Nextcloud, Paperless, Mealie, Immich |
